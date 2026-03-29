@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livre d'or</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+    <div class = "centered">
+        <h1>Le Livre d'Or</h1>
+        <a href = "livre.php">Afficher les messages</a>
+        <br><br>
+        <span style = "color : red";>Laissez un message sur mon livre d'or !</span>
+    </div>
+    <br>
+    <form action = "ajout_livre.php" method = "POST">
+        <div class = "bleu">
+            <label for = "nom">Votre nom ou pseudo : </label>
+            <br>
+            <input type = "text" name = "nom">
+            <br>
+            <label for = "email">Votre e-mail : </label>
+            <br>
+            <input type = "text" name = "email">
+            <br>
+            <label for = "message">Votre message : </label>
+            <br>
+            <textarea type = "text" name = "message" rows = "5" cols = "60"></textarea>
+            <br>
+            <input type ="submit" value = "Envoyer">
+        </div>
+    </form>
+
+    
+</body>
+</html>

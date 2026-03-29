@@ -1,0 +1,49 @@
+.centered {
+    text-align: center;
+}
+
+.bleu {
+    color : blue;
+}
+
+form {
+    background-color: lightgray;
+    border: solid;
+    padding: 10px;
+    width: 500px;
+    margin: auto;
+}
+
+table {
+    background-color: lightgray;
+    width: 800px;
+    margin: auto;
+    border: 1px solid blue;
+}
+
+.pseudo {color : yellow;
+         text-align: left;
+}
+
+.email {
+    color: purple;
+    text-align: right;
+}
+
+.message {
+    color:white;
+    text-align: left;
+
+}
+
+.date  {
+    text-align: center;
+}
+
+.nbMessages {
+    color:white;
+    background-color: blue;
+    border: 1px solid;
+    width: 800px;
+    margin: auto;
+}
